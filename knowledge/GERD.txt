@@ -1,0 +1,15 @@
+
+Disease:
+GERD
+
+Description:
+Gastroesophageal reflux disease, or GERD, is a digestive disorder that affects the lower esophageal sphincter (LES), the ring of muscle between the esophagus and stomach. Many people, including pregnant women, suffer from heartburn or acid indigestion caused by GERD.
+
+Symptoms:
+ stomach pain,  acidity,  ulcers on tongue,  vomiting,  cough,  chest pain
+
+Precautions:
+- avoid fatty spicy food
+- avoid lying down after eating
+- maintain healthy weight
+- exercise

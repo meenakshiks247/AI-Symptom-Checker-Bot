@@ -1,0 +1,15 @@
+
+Disease:
+Gastroenteritis
+
+Description:
+Gastroenteritis is an inflammation of the digestive tract, particularly the stomach, and large and small intestines. Viral and bacterial gastroenteritis are intestinal infections associated with symptoms of diarrhea , abdominal cramps, nausea , and vomiting .
+
+Symptoms:
+ vomiting,  sunken eyes,  dehydration,  diarrhoea
+
+Precautions:
+- stop eating solid food for while
+- try taking small sips of water
+- rest
+- ease back into eating

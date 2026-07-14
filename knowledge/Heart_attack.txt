@@ -1,0 +1,14 @@
+
+Disease:
+Heart attack
+
+Description:
+The death of heart muscle due to the loss of blood supply. The loss of blood supply is usually caused by a complete blockage of a coronary artery, one of the arteries that supplies blood to the heart muscle.
+
+Symptoms:
+ vomiting,  breathlessness,  sweating,  chest pain
+
+Precautions:
+- call ambulance
+- chew or swallow asprin
+- keep calm

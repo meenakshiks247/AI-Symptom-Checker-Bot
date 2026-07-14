@@ -1,0 +1,15 @@
+
+Disease:
+Urinary tract infection
+
+Description:
+Urinary tract infection: An infection of the kidney, ureter, bladder, or urethra. Abbreviated UTI. Not everyone with a UTI has symptoms, but common symptoms include a frequent urge to urinate and pain or burning when urinating.
+
+Symptoms:
+ burning micturition,  bladder discomfort,  foul smell of urine,  continuous feel of urine
+
+Precautions:
+- drink plenty of water
+- increase vitamin c intake
+- drink cranberry juice
+- take probiotics

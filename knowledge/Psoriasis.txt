@@ -1,0 +1,15 @@
+
+Disease:
+Psoriasis
+
+Description:
+Psoriasis is a common skin disorder that forms thick, red, bumpy patches covered with silvery scales. They can pop up anywhere, but most appear on the scalp, elbows, knees, and lower back. Psoriasis can't be passed from person to person. It does sometimes happen in members of the same family.
+
+Symptoms:
+ skin rash,  joint pain,  skin peeling,  silver like dusting,  small dents in nails,  inflammatory nails
+
+Precautions:
+- wash hands with warm soapy water
+- stop bleeding using pressure
+- consult doctor
+- salt baths

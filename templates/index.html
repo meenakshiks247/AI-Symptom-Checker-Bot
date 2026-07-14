@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symptom Checker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="brand">
+                <svg class="brand-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 17H10L13 8L19 26L22 17H28" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="brand-name">Symptom Checker</span>
+            </div>
+
+            <div class="sidebar-section">
+                <h2>Quick symptoms</h2>
+                <p class="subtitle">Tap a symptom to start the conversation.</p>
+                <div class="symptom-buttons">
+                    <button class="symptom-btn">Headache</button>
+                    <button class="symptom-btn">Fever</button>
+                    <button class="symptom-btn">Cough</button>
+                    <button class="symptom-btn">Stomach pain</button>
+                    <button class="symptom-btn">Sore throat</button>
+                    <button class="symptom-btn">Dizziness</button>
+                </div>
+            </div>
+
+            <button id="newChatBtn">
+                <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" width="15" height="15">
+                    <path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+                New conversation
+            </button>
+
+            <div class="sidebar-divider"></div>
+
+            <div class="info-stack">
+                <section class="card">
+                    <h3>Risk level</h3>
+                    <span id="riskBadge" class="risk unknown">Unknown</span>
+                </section>
+
+                <section class="card">
+                    <h3>Possible conditions</h3>
+                    <ul id="conditionList">
+                        <li>None</li>
+                    </ul>
+                </section>
+
+                <section class="card">
+                    <h3>Recommendation</h3>
+                    <p id="recommendation">Start chatting to receive recommendations.</p>
+                </section>
+            </div>
+
+            <p class="disclaimer">This tool offers general guidance only and does not replace professional medical advice.</p>
+        </aside>
+
+        <main class="chat-container">
+            <header class="chat-header">
+                <div>
+                    <h1>AI Symptom Checker</h1>
+                    <p class="chat-subtitle">Describe how you're feeling to get started</p>
+                </div>
+                <span class="status"><i class="status-dot"></i>Online</span>
+            </header>
+
+            <div class="pulse-divider" aria-hidden="true">
+                <svg viewBox="0 0 600 24" preserveAspectRatio="none">
+                    <path d="M0,12 L160,12 L180,2 L200,22 L220,12 L600,12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+            </div>
+
+            <section id="chatBox" class="chat-box"></section>
+            <div id="typing" class="typing">
+                <span class="typing-dots"><i></i><i></i><i></i></span>
+                Assistant is typing
+            </div>
+
+            <div class="input-area">
+                <input id="messageInput" type="text" placeholder="Describe your symptoms..." autocomplete="off">
+                <button id="sendBtn">Send</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

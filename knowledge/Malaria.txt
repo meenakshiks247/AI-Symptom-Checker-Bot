@@ -1,0 +1,15 @@
+
+Disease:
+Malaria
+
+Description:
+An infectious disease caused by protozoan parasites from the Plasmodium family that can be transmitted by the bite of the Anopheles mosquito or by a contaminated needle or transfusion. Falciparum malaria is the most deadly type.
+
+Symptoms:
+ chills,  vomiting,  high fever,  sweating,  headache,  nausea,  muscle pain
+
+Precautions:
+- Consult nearest hospital
+- avoid oily food
+- avoid non veg food
+- keep mosquitos out

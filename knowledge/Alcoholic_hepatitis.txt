@@ -1,0 +1,15 @@
+
+Disease:
+Alcoholic hepatitis
+
+Description:
+Alcoholic hepatitis is a diseased, inflammatory condition of the liver caused by heavy alcohol consumption over an extended period of time. It's also aggravated by binge drinking and ongoing alcohol use. If you develop this condition, you must stop drinking alcohol
+
+Symptoms:
+ vomiting,  yellowish skin,  abdominal pain,  swelling of stomach,  distention of abdomen,  history of alcohol consumption,  fluid overload
+
+Precautions:
+- stop alcohol consumption
+- consult doctor
+- medication
+- follow up

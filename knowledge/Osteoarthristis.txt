@@ -1,0 +1,15 @@
+
+Disease:
+Osteoarthristis
+
+Description:
+Osteoarthritis is the most common form of arthritis, affecting millions of people worldwide. It occurs when the protective cartilage that cushions the ends of your bones wears down over time.
+
+Symptoms:
+ joint pain,  neck pain,  knee pain,  hip joint pain,  swelling joints,  painful walking
+
+Precautions:
+- acetaminophen
+- consult nearest hospital
+- follow up
+- salt baths

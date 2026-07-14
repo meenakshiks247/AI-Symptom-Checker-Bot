@@ -1,0 +1,15 @@
+
+Disease:
+(vertigo) Paroymsal  Positional Vertigo
+
+Description:
+Benign paroxysmal positional vertigo (BPPV) is one of the most common causes of vertigo — the sudden sensation that you're spinning or that the inside of your head is spinning. Benign paroxysmal positional vertigo causes brief episodes of mild to intense dizziness.
+
+Symptoms:
+ vomiting,  headache,  nausea,  spinning movements,  loss of balance,  unsteadiness
+
+Precautions:
+- lie down
+- avoid sudden change in body
+- avoid abrupt head movment
+- relax

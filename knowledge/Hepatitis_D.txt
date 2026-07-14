@@ -1,0 +1,15 @@
+
+Disease:
+Hepatitis D
+
+Description:
+Hepatitis D, also known as the hepatitis delta virus, is an infection that causes the liver to become inflamed. This swelling can impair liver function and cause long-term liver problems, including liver scarring and cancer. The condition is caused by the hepatitis D virus (HDV).
+
+Symptoms:
+ joint pain,  vomiting,  fatigue,  yellowish skin,  dark urine,  nausea,  loss of appetite,  abdominal pain,  yellowing of eyes
+
+Precautions:
+- consult doctor
+- medication
+- eat healthy
+- follow up

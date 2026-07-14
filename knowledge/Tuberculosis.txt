@@ -1,0 +1,15 @@
+
+Disease:
+Tuberculosis
+
+Description:
+Tuberculosis (TB) is an infectious disease usually caused by Mycobacterium tuberculosis (MTB) bacteria. Tuberculosis generally affects the lungs, but can also affect other parts of the body. Most infections show no symptoms, in which case it is known as latent tuberculosis.
+
+Symptoms:
+ chills,  vomiting,  fatigue,  weight loss,  cough,  high fever,  breathlessness,  sweating,  loss of appetite,  mild fever,  yellowing of eyes,  swelled lymph nodes,  malaise,  phlegm,  chest pain,  blood in sputum
+
+Precautions:
+- cover mouth
+- consult doctor
+- medication
+- rest

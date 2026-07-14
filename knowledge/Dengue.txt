@@ -1,0 +1,15 @@
+
+Disease:
+Dengue
+
+Description:
+an acute infectious disease caused by a flavivirus (species Dengue virus of the genus Flavivirus), transmitted by aedes mosquitoes, and characterized by headache, severe joint pain, and a rash. — called also breakbone fever, dengue fever.
+
+Symptoms:
+ skin rash,  chills,  joint pain,  vomiting,  fatigue,  high fever,  headache,  nausea,  loss of appetite,  pain behind the eyes,  back pain,  muscle pain,  red spots over body
+
+Precautions:
+- drink papaya leaf juice
+- avoid fatty spicy food
+- keep mosquitos away
+- keep hydrated

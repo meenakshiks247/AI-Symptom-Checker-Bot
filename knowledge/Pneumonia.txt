@@ -1,0 +1,15 @@
+
+Disease:
+Pneumonia
+
+Description:
+Pneumonia is an infection in one or both lungs. Bacteria, viruses, and fungi cause it. The infection causes inflammation in the air sacs in your lungs, which are called alveoli. The alveoli fill with fluid or pus, making it difficult to breathe.
+
+Symptoms:
+ chills,  fatigue,  cough,  high fever,  breathlessness,  sweating,  malaise,  chest pain,  fast heart rate,  rusty sputum
+
+Precautions:
+- consult doctor
+- medication
+- rest
+- follow up

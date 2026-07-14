@@ -1,0 +1,15 @@
+
+Disease:
+Hypoglycemia
+
+Description:
+ Hypoglycemia is a condition in which your blood sugar (glucose) level is lower than normal. Glucose is your body's main energy source. Hypoglycemia is often related to diabetes treatment. But other drugs and a variety of conditions — many rare — can cause low blood sugar in people who don't have diabetes.
+
+Symptoms:
+ vomiting,  fatigue,  anxiety,  sweating,  headache,  nausea,  blurred and distorted vision,  excessive hunger,  slurred speech,  irritability,  palpitations
+
+Precautions:
+- lie down on side
+- check in pulse
+- drink sugary drinks
+- consult doctor

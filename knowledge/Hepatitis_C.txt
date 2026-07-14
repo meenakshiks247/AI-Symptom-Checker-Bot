@@ -1,0 +1,15 @@
+
+Disease:
+Hepatitis C
+
+Description:
+Inflammation of the liver due to the hepatitis C virus (HCV), which is usually spread via blood transfusion (rare), hemodialysis, and needle sticks. The damage hepatitis C does to the liver can lead to cirrhosis and its complications as well as cancer.
+
+Symptoms:
+ fatigue,  yellowish skin,  nausea,  loss of appetite,  family history
+
+Precautions:
+- Consult nearest hospital
+- vaccination
+- eat healthy
+- medication

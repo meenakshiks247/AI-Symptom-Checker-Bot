@@ -1,0 +1,15 @@
+
+Disease:
+Hypertension 
+
+Description:
+
+
+Symptoms:
+ headache,  chest pain,  dizziness,  loss of balance,  lack of concentration
+
+Precautions:
+- meditation
+- salt baths
+- reduce stress
+- get proper sleep

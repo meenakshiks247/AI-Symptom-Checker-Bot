@@ -1,0 +1,15 @@
+
+Disease:
+hepatitis A
+
+Description:
+Hepatitis A is a highly contagious liver infection caused by the hepatitis A virus. The virus is one of several types of hepatitis viruses that cause inflammation and affect your liver's ability to function.
+
+Symptoms:
+ joint pain,  vomiting,  yellowish skin,  dark urine,  nausea,  loss of appetite,  abdominal pain,  diarrhoea,  mild fever,  yellowing of eyes,  muscle pain
+
+Precautions:
+- Consult nearest hospital
+- wash hands through
+- avoid fatty spicy food
+- medication

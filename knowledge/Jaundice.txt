@@ -1,0 +1,15 @@
+
+Disease:
+Jaundice
+
+Description:
+Yellow staining of the skin and sclerae (the whites of the eyes) by abnormally high blood levels of the bile pigment bilirubin. The yellowing extends to other tissues and body fluids. Jaundice was once called the "morbus regius" (the regal disease) in the belief that only the touch of a king could cure it
+
+Symptoms:
+itching,  vomiting,  fatigue,  weight loss,  high fever,  yellowish skin,  dark urine,  abdominal pain
+
+Precautions:
+- drink plenty of water
+- consume milk thistle
+- eat fruits and high fiberous food
+- medication
